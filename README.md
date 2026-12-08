@@ -41,6 +41,19 @@ Physik spürbar machen: Schwerkraft, Reibung und G-Kräfte entscheiden, ob der Z
 ## Technik
 HTML, CSS und JavaScript (Ordner `js`), Töne über die Web Audio API. Optionaler kleiner Node-Server (`server.js`).
 
+## Mit KI erstellt
+Idee und Konzept sind von mir. Umgesetzt habe ich das Spiel mit **Google Antigravity** (KI-Entwicklungsumgebung). Getestet und angepasst habe ich es selbst.
+
+## Datenschutz
+- Keine Cookies, kein Tracking, keine Werbung, keine Anmeldung.
+- Keine Verbindung zu fremden Servern: Schriften und Code liegen direkt im Projekt.
+- Gespeicherte Bahnen liegen nur in deinem eigenen Browser (localStorage) und werden nirgendwohin gesendet.
+- Die Seite wird über GitHub Pages bereitgestellt. Beim Aufruf verarbeitet GitHub technisch nötige Daten wie die IP-Adresse. Details: [GitHub-Datenschutzerklärung](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Urheberrecht
+Alle Grafiken und Töne werden im Code erzeugt. Es werden keine fremden Bilder, Musikstücke, Logos oder Schriften ohne passende Lizenz verwendet. Die Schriften stehen unter der SIL Open Font License.
+Die Bahn-Namen und Figuren sind frei erfunden. Es besteht keine Verbindung zu echten Freizeitparks oder anderen Achterbahn-Spielen.
+
 ## Mitwirkende
 - Sabrina Preuß (@TheBrina91): Idee, fachliche Anforderungen, Umsetzung
 - dvrkstvr (@dvrkstvr): Mitwirkung, darf das Projekt bearbeiten und weiterentwickeln
