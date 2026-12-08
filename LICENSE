@@ -1,65 +1,38 @@
-PROPRIETARY & RESTRICTED SOFTWARE LICENSE
-Copyright (c) 2026 TheBrina91. Alle Rechte vorbehalten / All Rights Reserved.
+Copyright (c) 2026 Sabrina Preuß und dvrkstvr (https://github.com/dvrkstvr). Alle Rechte vorbehalten.
 
-================================================================================
-DEUTSCH (Verbindliche Lizenzbestimmungen)
-================================================================================
+DEUTSCH
 
-1. URHEBERRECHT & EIGENTUM
-Diese Software ("CoasterCraft 2D") einschließlich sämtlicher Quellcodes, Skripte,
-Grafiken, Audiosynthese-Routinen, Dokumentationen und zugehöriger Dateien ist
-urheberrechtlich geschützt. Alle Rechte verbleiben beim Urheber (TheBrina91).
+Erlaubt:
+- Den Code auf GitHub ansehen.
+- Das Projekt über die veröffentlichte Webseite (GitHub Pages) nutzen und testen.
 
-2. EXKLUSIVE NUTZUNGS- UND BEARBEITUNGSERLAUBNIS
-Ausgenommen vom allgemeinen Verbot ist ausschließlich der folgende GitHub-Account:
-  - GitHub-Nutzer: dvrkstvr (https://github.com/dvrkstvr)
-  - sowie der Repository-Eigentümer: TheBrina91 (https://github.com/TheBrina91)
+Ausnahme: Der Mitwirkende dvrkstvr (https://github.com/dvrkstvr) darf das
+Projekt herunterladen, bearbeiten und weiterentwickeln.
 
-Nur `dvrkstvr` (und `TheBrina91`) ist es gestattet, diese Software und ihren
-Quellcode herunterzuladen, zu klonen, zu speichern, zu verändern, zu bearbeiten,
-weiterzuentwickeln oder für eigene Zwecke zu nutzen.
 
-3. STRIKTES VERBOT FÜR ALLE ANDEREN PERSONEN / DRITTE
-Jeder anderen natürlichen oder juristischen Person (außer `dvrkstvr` und `TheBrina91`)
-ist es ohne vorherige ausdrückliche schriftliche Genehmigung STRIKT UNTERSAGT:
-  a) das Repository oder Teile davon herunterzuladen (Download, Clone, Fork),
-  b) den Quellcode oder Assets zu kopieren, zu vervielfältigen oder lokal zu speichern,
-  c) den Quellcode zu bearbeiten, zu modifizieren, zu dekompilieren oder abgeleitete
-     Werke (Derivative Works) daraus zu erstellen,
-  d) die Software oder Teile davon kommerziell oder nicht-kommerziell weiterzuverbreiten
-     oder erneut zu veröffentlichen.
+Nicht erlaubt ohne schriftliche Zustimmung von Sabrina Preuß:
+- Kopieren
+- Verändern
+- Weitergeben
+- Woanders veröffentlichen
+- Kommerziell nutzen
 
-Die öffentliche Bereitstellung des Repositories dient ausschließlich dem technischen
-Hosting über GitHub Pages (Ansicht im Webbrowser) sowie dem autorisierten Zugriff
-durch `github.com/dvrkstvr`.
+Rechte aus den GitHub-Nutzungsbedingungen (Ansehen und Forken innerhalb
+von GitHub) bleiben unberührt.
 
-================================================================================
-ENGLISH (Binding License Terms)
-================================================================================
+Kontakt: https://github.com/TheBrina91
 
-1. COPYRIGHT & OWNERSHIP
-This software ("CoasterCraft 2D"), including all source code, scripts, styles,
-assets, documentation, and related files, is proprietary and protected by copyright
-law. All rights are reserved by the author (TheBrina91).
+ENGLISH
 
-2. EXCLUSIVE GRANT OF PERMISSION
-Permission to download, clone, copy, modify, edit, adapt, or otherwise use this
-software and its source code is granted EXCLUSIVELY to:
-  - GitHub User: dvrkstvr (https://github.com/dvrkstvr)
-  - Repository Owner: TheBrina91 (https://github.com/TheBrina91)
+Copyright (c) 2026 Sabrina Preuß and dvrkstvr (https://github.com/dvrkstvr). All rights reserved.
 
-3. STRICT PROHIBITION FOR ALL OTHER PARTIES
-Except for `dvrkstvr` and `TheBrina91`, NO person, organization, or entity is
-permitted to:
-  a) download, clone, fork, or archive this repository or any part of its source code,
-  b) modify, edit, adapt, translate, reverse-engineer, or create derivative works
-     based on this software,
-  c) redistribute, sublicense, host, or republish this software or any portion of it
-     in any form, whether commercial or non-commercial.
+Allowed: viewing the code on GitHub and using or testing the project via the
+published website (GitHub Pages).
+Exception: the contributor dvrkstvr (https://github.com/dvrkstvr) may
+download, edit and further develop the project.
+Not allowed without written permission: copying, modifying, distributing,
+republishing elsewhere, or commercial use.
+Rights granted by the GitHub Terms of Service (viewing and forking within
+GitHub) remain unaffected.
 
-Public visibility of this repository exists solely for GitHub Pages web hosting and
-for authorized access by `github.com/dvrkstvr`. Any unauthorized downloading, copying,
-or modification constitutes a violation of copyright law.
-
-4. DISCLAIMER
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+Contact: https://github.com/TheBrina91
